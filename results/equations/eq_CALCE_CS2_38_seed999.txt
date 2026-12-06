@@ -1,11 +1,6 @@
-Dataset: CALCE
-Held-Out Cell: CS2_38
-Seed: 999
-E_sel Improved Validation: False
-E_sel Expression: 0 (no correction)
-D_sel Improved Validation: False
-D_sel Expression: 0 (no correction)
-D_forced Expression: cc_charge_time + cycle + 0.246
-E_forced Expression: cc_charge_time + cycle + 0.246
-E_shrunk Chosen Alpha: 0.0
-Recalibration factor s (var): 0.2553, s (quantile): 0.1543
+Dataset: CALCE | Cell: CS2_38 | Seed: 999
+Selected (E_sel improved=False): 0 (no correction)
+Forced E_forced SymPy: 2*cc_charge_time + cycle + ic_peak_voltage
+SymPy Expression: 0
+Forced D_forced SymPy: cc_charge_time*cv_charge_time + 2*cc_charge_time + 2*ic_peak_voltage + 0.7661723065719146
+Recalibration factor s: 0.2145

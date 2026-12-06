@@ -1,0 +1,14 @@
+{
+  "hardware": "Local CPU (Linux-7.0.0-44-generic-x86_64-with-glibc2.43)",
+  "nasa_clean_cells": 34,
+  "nasa_clean_cycles": 2534,
+  "calce_clean_cells": 6,
+  "calce_clean_cycles": 5283,
+  "total_clean_cells": 40,
+  "total_clean_cycles": 7817,
+  "seeds": [
+    42,
+    123,
+    999
+  ]
+}

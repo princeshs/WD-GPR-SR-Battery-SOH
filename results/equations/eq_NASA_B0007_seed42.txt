@@ -1,11 +1,6 @@
-Dataset: NASA
-Held-Out Cell: B0007
-Seed: 42
-E_sel Improved Validation: False
-E_sel Expression: 0 (no correction)
-D_sel Improved Validation: False
-D_sel Expression: 0 (no correction)
-D_forced Expression: cv_charge_time*(ic_peak_height - 1.0*ic_peak_voltage) - 4.0*ic_peak_voltage
-E_forced Expression: cv_charge_time*(ic_peak_height - 1.0*ic_peak_voltage) + cycle - 4.0*ic_peak_voltage
-E_shrunk Chosen Alpha: 0.0
-Recalibration factor s (var): 1.1788, s (quantile): 1.0188
+Dataset: NASA | Cell: B0007 | Seed: 42
+Selected (E_sel improved=False): 0 (no correction)
+Forced E_forced SymPy: ic_peak_voltage + 0.9306399747253797
+SymPy Expression: 0
+Forced D_forced SymPy: 2*cc_charge_time*cycle + 1.861279949450759
+Recalibration factor s: 1.1988

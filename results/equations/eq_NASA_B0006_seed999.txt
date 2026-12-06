@@ -1,11 +1,6 @@
-Dataset: NASA
-Held-Out Cell: B0006
-Seed: 999
-E_sel Improved Validation: False
-E_sel Expression: 0 (no correction)
-D_sel Improved Validation: False
-D_sel Expression: 0 (no correction)
-D_forced Expression: -0.608000000000000
-E_forced Expression: -0.608000000000000
-E_shrunk Chosen Alpha: 0.0
-Recalibration factor s (var): 0.4427, s (quantile): 0.4207
+Dataset: NASA | Cell: B0006 | Seed: 999
+Selected (E_sel improved=False): 0 (no correction)
+Forced E_forced SymPy: cc_charge_time*cycle + cc_charge_time*(cc_charge_time + cycle)
+SymPy Expression: 0
+Forced D_forced SymPy: (cc_charge_time*cycle + 0.8804186765959265)*(cc_charge_time*cycle + 1.760837353191853)
+Recalibration factor s: 1.1285

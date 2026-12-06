@@ -1,0 +1,6 @@
+Dataset: CALCE | Cell: CS2_33 | Seed: 42
+Selected (E_sel improved=False): 0 (no correction)
+Forced E_forced SymPy: 2*cc_charge_time + 2*cv_charge_time + 0.3050824327471733
+SymPy Expression: 0
+Forced D_forced SymPy: 2*cc_charge_time + 2*cv_charge_time + 0.39488684855008227
+Recalibration factor s: 0.1834

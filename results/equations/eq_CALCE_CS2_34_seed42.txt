@@ -1,0 +1,6 @@
+Dataset: CALCE | Cell: CS2_34 | Seed: 42
+Selected (E_sel improved=True): cc_charge_time + cycle
+Forced E_forced SymPy: cc_charge_time + cycle
+SymPy Expression: cc_charge_time + cycle
+Forced D_forced SymPy: cc_charge_time + cycle
+Recalibration factor s: 0.2711

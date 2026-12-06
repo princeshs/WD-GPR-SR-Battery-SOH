@@ -1,11 +1,6 @@
-Dataset: CALCE
-Held-Out Cell: CS2_36
-Seed: 123
-E_sel Improved Validation: False
-E_sel Expression: 0 (no correction)
-D_sel Improved Validation: False
-D_sel Expression: 0 (no correction)
-D_forced Expression: 2.0*ic_peak_voltage*(cv_charge_time - 1.0*ic_peak_voltage)
-E_forced Expression: cc_charge_time + cycle + 2.0*ic_peak_voltage*(cv_charge_time - 1.0*ic_peak_voltage)
-E_shrunk Chosen Alpha: 0.0
-Recalibration factor s (var): 0.2994, s (quantile): 0.2643
+Dataset: CALCE | Cell: CS2_36 | Seed: 123
+Selected (E_sel improved=False): 0 (no correction)
+Forced E_forced SymPy: (-cc_charge_time + ic_peak_height)*(cc_charge_time + cv_charge_time)*(-cv_charge_time + cycle) + 0.7666588431882626
+SymPy Expression: 0
+Forced D_forced SymPy: 3*cc_charge_time + cv_charge_time + cycle + ic_peak_voltage + 0.8989930412347873
+Recalibration factor s: 0.3366

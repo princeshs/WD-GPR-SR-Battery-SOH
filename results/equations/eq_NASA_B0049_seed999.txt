@@ -1,0 +1,6 @@
+Dataset: NASA | Cell: B0049 | Seed: 999
+Selected (E_sel improved=False): 0 (no correction)
+Forced E_forced SymPy: ic_peak_voltage + 1.532344613143829
+SymPy Expression: 0
+Forced D_forced SymPy: cc_charge_time**2 + 2*cc_charge_time + 3*ic_peak_voltage
+Recalibration factor s: 1.3758
